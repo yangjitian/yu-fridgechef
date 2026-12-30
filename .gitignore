@@ -1,0 +1,62 @@
+# 本地敏感配置与凭据（严禁提交）
+application-local.yml
+**/application-local.yml
+application-secret.yml
+**/application-secret.yml
+*.local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# AI 工具工作目录、技能与临时素材（含大体积原图与嵌套仓库）
+/.agent/
+/.workbuddy/
+/.cursor/
+/.claude/
+/.gemini/
+
+# 原型、根目录重复素材与排除文档（正式静态资源位于 frontend/public/assets/ 与 frontend/public/favicon.ico）
+/example.html
+/example.*.html
+/favicon.ico
+/assets/
+/docs/Database Design Principles.md
+
+# 后端构建产物与包装器缓存
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# 前端依赖、构建产物与缓存
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/coverage/
+frontend/.eslintcache
+frontend/*.tsbuildinfo
+**/*.tsbuildinfo
+
+# 日志与临时文件
+logs/
+tmp/
+temp/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# IDE 与系统文件
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
